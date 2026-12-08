@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/Harish-1828/leet-code/tree/master/0940-distinct-subsequences-ii) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Harish-1828/leet-code/tree/master/1227-airplane-seat-assignment-probability) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Harish-1828/leet-code/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harish-1828/leet-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3260-find-the-largest-palindrome-divisible-by-k](https://github.com/Harish-1828/leet-code/tree/master/3260-find-the-largest-palindrome-divisible-by-k) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Harish-1828/leet-code/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3665-twisted-mirror-path-count](https://github.com/Harish-1828/leet-code/tree/master/3665-twisted-mirror-path-count) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Harish-1828/leet-code/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/Harish-1828/leet-code/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [1980-find-unique-binary-string](https://github.com/Harish-1828/leet-code/tree/master/1980-find-unique-binary-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harish-1828/leet-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2299-strong-password-checker-ii](https://github.com/Harish-1828/leet-code/tree/master/2299-strong-password-checker-ii) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Harish-1828/leet-code/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Harish-1828/leet-code/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/Harish-1828/leet-code/tree/master/1386-cinema-seat-allocation) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Harish-1828/leet-code/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/Harish-1828/leet-code/tree/master/1727-largest-submatrix-with-rearrangements) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harish-1828/leet-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Harish-1828/leet-code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Harish-1828/leet-code/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Harish-1828/leet-code/tree/master/2656-maximum-sum-with-exactly-k-elements) |
