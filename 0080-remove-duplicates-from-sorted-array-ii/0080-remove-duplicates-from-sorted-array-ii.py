@@ -24,5 +24,4 @@ class Solution:
                 c[temp]=nums[i]
                 temp+=1
         nums[:]=c
-        print(temp,nums)
         return temp
